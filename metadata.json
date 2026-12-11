@@ -1,0 +1,6 @@
+{
+  "name": "Wellspring Medical",
+  "description": "Full-stack Doctor Appointment Booking System featuring a React patient booking portal, AngularJS admin dashboard, and Express/MongoDB REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
